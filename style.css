@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(lock.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.form {
+    border: 2px solid white;
+    border-radius: 40px;
+    width: 500px;
+    /* Change height to min-height */
+    min-height: 450px; 
+    /* Remove the fixed height: 400px; */
+    padding: 30px; 
+    text-align: center;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    
+    /* This helps keep everything inside */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+h2{
+    font-size: 30px;
+    padding: 30px;
+    color: white;
+    transition: 0.8s;
+}
+
+.form_input{
+    margin-top: 30px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    transition: 0.8s;
+}
+
+input{
+    width: 90%; 
+    max-width: 400px;
+    height: 50px;
+    padding-left: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 50px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+
+}
+
+input::placeholder{
+    color: white;
+   
+}
+button{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.8s;
+}
+
+button:hover{
+    background-color: rgb(8, 151, 151);
+    box-shadow: 0px 0px 5px;
+
+}
+
+/* Container that holds everything */
+.dashboard-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Glassy Header */
+.vault-header {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+/* Horizontal Add Form - much cleaner than a box */
+.add-entry-bar {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.add-entry-bar form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.add-entry-bar input {
+    flex: 1;
+    min-width: 200px;
+    height: 40px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: white;
+    padding-left: 15px;
+}
+
+/* Modern Glassy Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    overflow: hidden;
+    color: white;
+}
+
+th {
+    background: rgba(8, 151, 151, 0.5);
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.password-text {
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 2px;
+    margin-right: 10px;
+}
+
+.show-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: cyan;
+    font-size: 1.2rem;
+}
+
+.del-btn {
+    background: rgba(255, 0, 0, 0.4) !important;
+}
+
+.del-btn:hover {
+    background: rgba(255, 0, 0, 0.8) !important;
+}
+
+/* Specialized styling for shorter forms like Edit */
+.form-compact {
+    min-height: 350px !important; /* Shorter than the register form */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; /* Evenly spaces the two inputs and button */
+    padding: 40px;
+}
+
+.edit-title {
+    margin-bottom: 10px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
